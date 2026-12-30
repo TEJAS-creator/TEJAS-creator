@@ -120,13 +120,6 @@ Distributed audio fingerprinting and song identification with parallel database 
 
 <div align="center">
 
-<a href="https://github.com/TEJAS-creator">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TEJAS-creator&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=DCE7F5&rank_icon=github" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/TEJAS-creator">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEJAS-creator&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=DCE7F5" alt="Most used languages"/>
-</a>
-
 <img width="95%" src="https://streak-stats.demolab.com?user=TEJAS-creator&hide_border=true&background=050816&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=DCE7F5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8292A8" alt="GitHub contribution streak"/>
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=TEJAS-creator&bg_color=050816&color=DCE7F5&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
