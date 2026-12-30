@@ -16,9 +16,7 @@ B.Tech in Computer Science Engineering, MIT Bengaluru
 ## About Me
  
 I am a Computer Science undergraduate who builds intelligent applications at the intersection of **artificial intelligence and software engineering**. I enjoy taking ideas from concept to implementation, understanding systems from the ground up, and building practical projects that solve real-world problems.
- 
-I am currently focused on **agentic AI, LLM engineering, and retrieval-augmented generation (RAG)**, while strengthening my foundations in computer science and software development.
- 
+  
 ---
  
 ## Featured Projects
