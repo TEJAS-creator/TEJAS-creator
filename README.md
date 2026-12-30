@@ -25,46 +25,38 @@
 
 ```python
 class Tejas:
-    def __init__(self):
-        self.name = "Tejas N."
-        self.education = "B.Tech CSE @ MIT Bengaluru"
-        self.role = "Developer & AI Engineer in Progress"
-        self.interests = [
-            "Artificial Intelligence",
-            "Agentic AI & LLM Engineering",
-            "Computer Vision",
-            "Full-Stack Development",
-            "Cybersecurity"
-        ]
-        self.current_focus = [
-            "Building AI-powered applications",
-            "Exploring autonomous AI agents",
-            "Mastering Data Structures & Algorithms",
-            "Learning system design"
-        ]
+    name = "Tejas N."
+    education = "B.Tech Computer Science Engineering"
+    university = "MIT Bengaluru"
+    role = "Developer | AI Engineer in Progress"
+
+    interests = [
+        "Artificial Intelligence & LLMs",
+        "Agentic AI & Multi-Agent Systems",
+        "Computer Vision",
+        "Full-Stack Development",
+        "Cybersecurity"
+    ]
+
+    currently_learning = [
+        "LangChain & LangGraph",
+        "RAG & LLM Engineering",
+        "Data Structures & Algorithms",
+        "AI System Design"
+    ]
 
     def ambition(self):
-        return "Build technology that actually solves problems."
+        return "Build intelligent systems that solve real-world problems."
+
 
 me = Tejas()
 ```
 
-I'm a Computer Science undergraduate who enjoys building things at the intersection of software engineering and artificial intelligence.
+I'm a Computer Science undergraduate passionate about building intelligent applications and exploring the intersection of **Artificial Intelligence, software engineering, and emerging technologies.**
 
-I like going beyond tutorials — understanding how systems work internally, experimenting with new technologies, and turning ideas into functional applications.
+I enjoy taking ideas from concept to implementation — experimenting with new frameworks, understanding systems from the ground up, and building practical projects that solve real-world problems.
 
-Currently exploring the world of **Agentic AI, LLM orchestration, RAG systems, and production-ready AI applications.**
-
----
-
-## `what I build`
-
-<div align="center">
-
-### SELECTED PROJECTS
-
-</div>
-
+Currently diving deeper into **Agentic AI, LLM Engineering, RAG pipelines, and autonomous AI systems**, while strengthening my foundations in computer science and software development.
 ### 🛰️ SATQ AI — Geospatial Intelligence Platform
 
 An AI-powered satellite imagery analysis platform that transforms natural-language queries into actionable geospatial intelligence.
