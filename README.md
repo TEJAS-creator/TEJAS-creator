@@ -1,261 +1,215 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# Tejas N.
+<!-- Animated header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:050816,50:0B1830,100:00D9FF&text=TEJAS%20N.&fontColor=EAFBFF&fontSize=48&fontAlignY=38&desc=AI%20Engineer%20in%20Progress%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=16" width="100%" alt="Tejas animated profile header"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=Aspiring+AI+Engineer;Full-Stack+Developer;Computer+Vision+Enthusiast;Agentic+AI+%26+LLM+Explorer;Building+Intelligent+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2500\&pause=900\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Aspiring+AI+Engineer;Full-Stack+Developer;Computer+Vision+Enthusiast;Agentic+AI+%26+LLM+Explorer;Building+Intelligent+Applications)" alt="Typing animation" />
+<a href="https://my-portfolio-tejas.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=07111F" alt="Portfolio"/>
+</a>
+<a href="https://github.com/TEJAS-creator">
+  <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://github.com/TEJAS-creator?tab=repositories">
+  <img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Projects"/>
+</a>
 
-**B.Tech CSE · MIT Bengaluru · India**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Building+useful+things+with+AI.;Exploring+agents%2C+RAG+%26+computer+vision.;Turning+ideas+into+working+products.;Learning+by+building%2C+breaking+%26+improving." alt="Typing introduction"/>
 
-\<a href="[https://my-portfolio-tejas.vercel.app/](https://my-portfolio-tejas.vercel.app/)">\<img src="[https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge\&logo=vercel\&logoColor=black)" />\</a>
-\<a href="[https://github.com/TEJAS-creator](https://github.com/TEJAS-creator)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
-\<a href="[https://linkedin.com/in/tejas-n-june2006](https://linkedin.com/in/tejas-n-june2006)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
-
-\</div>
-
----
-
-\<img align="right" width="250" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" alt="Developer coding animation" />
-
-### 👨‍💻 About Me
-
-- Computer Science undergraduate passionate about AI and software engineering.
-- Building intelligent applications with LLMs and computer vision.
-- Exploring Agentic AI, RAG and multimodal systems.
-- Interested in solving real-world problems through technology.
-- Always learning, experimenting and building new things.
-
-\<br clear="right"/>
+</div>
 
 ---
 
-### 🚀 Featured Projects
+## `$ whoami`
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+```yaml
+name: Tejas N.
+role: B.Tech Computer Science student
+university: Manipal Institute of Technology, Bengaluru
+interests:
+  - AI Engineering & Agentic Systems
+  - Full-Stack Product Development
+  - Computer Vision & Applied Machine Learning
+  - Developer Tools and Automation
+currently_focused_on:
+  - Building practical AI-powered applications
+  - Learning agent workflows, retrieval and evaluation
+  - Strengthening computer science fundamentals
+mindset: "Learn deeply. Build relentlessly. Ship thoughtfully."
+```
 
-\<h3>🛰️ SATQ AI\</h3>
+I'm a computer science student who enjoys taking ideas from a rough concept to a working application. I like exploring the intersection of **AI, software engineering and practical problem-solving** — especially projects that combine a clean user experience with useful systems behind the scenes.
 
+- 🔭 Building and experimenting with AI-powered applications.
+- 🧠 Learning the internals of LLMs, RAG pipelines and agentic workflows.
+- 👁️ Interested in computer vision, multimodal AI and geospatial intelligence.
+- ⚙️ Enjoy building full-stack tools, automations and developer-focused products.
+- 📍 Bengaluru, India.
+
+## `~/projects` — Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛰️ SATQ AI
 **Geospatial Intelligence Platform**
 
-Natural-language satellite imagery analysis with multimodal AI.
+Natural-language-driven satellite imagery analysis with multimodal AI, computer vision, interactive mapping, segmentation and change detection.
 
-- SAM 2 zero-shot segmentation
-- Grounding DINO detection
-- Interactive geospatial mapping
-- GeoJSON export
+`React` `FastAPI` `PyTorch` `Gemini` `Grounding DINO` `SAM 2` `PostGIS`
 
-`React` `FastAPI` `PyTorch` `Gemini` `SAM 2` `PostGIS`
+<a href="https://github.com/TEJAS-creator/AI-Project-FullStack">↗ View repository</a>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-\<h3>🏗️ AI Crack Detection\</h3>
+### 🧱 AI Crack Detection
+**Infrastructure Inspection · Hackverse 2.0**
 
-**Hackverse 2.0 Finalist**
+AI-assisted structural defect analysis for images, videos and live camera feeds, with inspection reports and human review workflows. IBM-judged finalist among 90 teams.
 
-AI-based infrastructure inspection system.
+`React` `TypeScript` `FastAPI` `OpenCV` `Gemini` `IBM Granite`
 
-- Image and video crack detection
-- Live camera analysis
-- Multi-engine AI architecture
-- IBM Granite reports
+<a href="https://github.com/TEJAS-creator/CDS-Crack-Detection-System">↗ View repository</a>
 
-`React` `TypeScript` `FastAPI` `OpenCV` `IBM Granite`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[Repository ↗](https://github.com/TEJAS-creator/CDS-Crack-Detection-System)
-
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top">
-
-\<h3>🤖 JARVIS Assistant\</h3>
-
+### 🎙️ JARVIS
 **Voice-Controlled AI Coding Assistant**
 
-A hands-free desktop developer assistant.
+A voice-driven desktop assistant for codebase questions, general assistance and Git/GitHub workflows, using speech recognition and intent routing.
 
-- Wake-word activation
-- Context-aware code assistance
-- Git and GitHub automation
-- Local and cloud AI models
+`Python` `Groq Whisper` `LLMs` `Silero VAD` `Edge TTS` `GitHub CLI`
 
-`Python` `Groq` `Whisper` `Ollama` `n8n`
+<a href="https://github.com/TEJAS-creator/Jarvis-Assistant">↗ View repository</a>
 
-[Repository ↗](https://github.com/TEJAS-creator/Jarvis-Assistant)
+</td>
+<td width="50%" valign="top">
 
-\</td>
-\<td width="50%" valign="top">
+### 📚 RAG Document Intelligence
+**Context-Aware Knowledge Retrieval**
 
-\<h3>🧠 RAG Document Intelligence\</h3>
+A retrieval-augmented question-answering application for custom document collections, combining chunking, semantic retrieval, vector search and language models.
 
-**Semantic Document Q&A**
+`Python` `FAISS` `Hugging Face` `Flan-T5` `LangChain` `Streamlit`
 
-Document retrieval and context-grounded question answering.
+<a href="https://github.com/TEJAS-creator/Agentic-AI">↗ Explore AI work</a>
 
-- Document ingestion and chunking
-- Semantic embeddings
-- FAISS vector search
-- LLM-powered responses
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-`Python` `FAISS` `LangChain` `Hugging Face` `Streamlit`
+### 📊 AI Finance Analyzer
+**Spending Intelligence & Analytics**
 
-\</td>
-\</tr>
+An interactive financial analytics application for exploring spending patterns, categorizing expenses and generating useful insights from financial data.
 
-\<tr>
-\<td width="50%" valign="top">
+`Python` `Pandas` `NumPy` `Matplotlib` `Scikit-learn` `Streamlit`
 
-\<h3>💹 Finance Analyzer\</h3>
+<a href="https://github.com/TEJAS-creator/finance-app">↗ View repository</a>
 
-**AI-Powered Financial Insights**
+</td>
+<td width="50%" valign="top">
 
-Interactive expense analysis and visualization.
+### 🎵 SOUNDMATCH
+**Audio Fingerprinting & Song Identification**
 
-- Expense categorization
-- Financial data visualization
-- Experimental predictive analytics
+A distributed audio-identification system using acoustic landmarks and parallel database search, with a dashboard for uploads and performance benchmarking.
 
-`Python` `Pandas` `NumPy` `Scikit-learn`
+`C` `OpenMPI` `Python` `Librosa` `NumPy` `SciPy` `Flask`
 
-[Repository ↗](https://github.com/TEJAS-creator/finance-app)
+<a href="https://github.com/TEJAS-creator/Sound-Match-System">↗ View repository</a>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+</tr>
+</table>
 
-\<h3>🎵 SoundMatch\</h3>
+<details>
+<summary><b>➕ Explore more repositories</b></summary>
+<br/>
 
-**Parallel Audio Fingerprinting**
+Browse my public repositories, experiments and learning projects:
 
-Distributed audio identification system.
+**<a href="https://github.com/TEJAS-creator?tab=repositories">Open all repositories →</a>**
 
-- Acoustic landmark extraction
-- Audio fingerprint matching
-- MPI parallel processing
-- Performance benchmarking
+</details>
 
-`C` `OpenMPI` `Python` `Librosa` `SciPy`
+## `⚡ tech_stack`
 
-[Repository ↗](https://github.com/TEJAS-creator/Sound-Match-System)
-
-\</td>
-\</tr>
-\</table>
-
----
-
-### 💻 Tech Stack
+<div align="center">
 
 **Languages**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,c,js,ts,html,css&theme=dark](https://skillicons.dev/icons?i=python,java,c,js,ts,html,css\&theme=dark)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,c&theme=dark" alt="Python, JavaScript, TypeScript, Java and C"/>
 
 **Frontend & Backend**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,fastapi&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,fastapi\&theme=dark)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,fastapi&theme=dark" alt="React, Next.js, HTML, CSS, Tailwind, Node.js and FastAPI"/>
 
-**AI & Machine Learning**
+**AI / ML & Data**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=pytorch,opencv&theme=dark](https://skillicons.dev/icons?i=pytorch,opencv\&theme=dark)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV and scikit-learn"/>
 
-`LangChain` · `LangGraph` · `Hugging Face` · `FAISS` · `RAG` · `LLMs` · `AI Agents` · `NLP` · `Computer Vision`
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-20232A?style=flat-square&logo=graphql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-00D9FF?style=flat-square&logo=opencv&logoColor=black"/>
 
-**Databases & Developer Tools**
+**Databases, Cloud & Tools**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=postgres,sqlite,firebase,docker,git,github,linux,vercel,vscode&theme=dark](https://skillicons.dev/icons?i=postgres,sqlite,firebase,docker,git,github,linux,vercel,vscode\&theme=dark)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,docker,git,github,vercel,vscode,linux&theme=dark" alt="PostgreSQL, SQLite, Firebase, Docker, Git, GitHub, Vercel, VS Code and Linux"/>
 
-`PostGIS` · `REST APIs` · `CI/CD` · `n8n` · `Streamlit`
+</div>
 
----
+## `📈 github_activity`
 
-### 🌱 Currently Exploring
+<div align="center">
 
-\<details>
-\<summary>\<b>🤖 Agentic AI & LLM Engineering\</b>\</summary>
-\<br>
+<a href="https://github.com/TEJAS-creator">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TEJAS-creator&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=00D9FF&text_color=DCE7F5&rank_icon=github" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/TEJAS-creator">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEJAS-creator&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=DCE7F5" alt="Most used languages"/>
+</a>
 
-- LangGraph and autonomous agents
-- Multi-agent systems
-- Advanced RAG architectures
-- Embeddings and vector databases
-- AI system design
+<img width="95%" src="https://streak-stats.demolab.com?user=TEJAS-creator&hide_border=true&background=050816&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=DCE7F5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8292A8" alt="GitHub contribution streak"/>
 
-\</details>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=TEJAS-creator&bg_color=050816&color=DCE7F5&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
 
-\<details>
-\<summary>\<b>🔐 Cybersecurity\</b>\</summary>
-\<br>
+</div>
 
-- Linux and networking
-- SOC operations
-- Blue Team fundamentals
-- Security monitoring and log analysis
+## `🧭 beyond_the_code`
 
-\</details>
+I believe good engineering is more than getting something to run. I enjoy understanding why systems work, experimenting with new ideas, and improving through consistent practice.
 
-\<details>
-\<summary>\<b>☁️ Cloud & Development\</b>\</summary>
-\<br>
+When I'm not building projects, I'm usually working through computer science fundamentals, solving DSA problems or exploring a new technology.
 
-- Docker and containerization
-- Backend engineering
-- CI/CD pipelines
-- Production deployment
+## `🤝 let's_connect`
 
-\</details>
+<div align="center">
 
-\<details>
-\<summary>\<b>📚 Computer Science\</b>\</summary>
-\<br>
+**Have an interesting idea, collaboration or opportunity? Let's talk.**
 
-- Data Structures and Algorithms
-- NeetCode 150
-- Operating Systems
-- Computer Networks
-- Database Systems
+<a href="https://my-portfolio-tejas.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20my%20website-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<a href="https://github.com/TEJAS-creator">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</details>
+<br/><br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=TEJAS-creator&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views"/>
 
-### 📊 GitHub Statistics
+<br/>
 
-\<div align="center">
+*"Build things that make people curious about how they work."*
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=TEJAS-creator&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=TEJAS-creator\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=00D9FF\&text_color=FFFFFF\&rank_icon=github)" alt="GitHub stats" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00D9FF,50:0B1830,100:050816" width="100%" alt="Footer"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TEJAS-creator&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=TEJAS-creator\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&text_color=FFFFFF)" alt="Most used languages" />
-
-\<br/>
-
-\<img width="90%" src="[https://streak-stats.demolab.com/?user=TEJAS-creator&theme=dark&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF](https://streak-stats.demolab.com/?user=TEJAS-creator\&theme=dark\&hide_border=true\&background=0D1117\&ring=00D9FF\&fire=00D9FF\&currStreakLabel=00D9FF)" alt="GitHub streak" />
-
-\<br/>
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=TEJAS-creator&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=TEJAS-creator\&bg_color=0D1117\&color=00D9FF\&line=00D9FF\&point=FFFFFF\&area=true\&hide_border=true)" alt="GitHub contribution graph" />
-
-\</div>
-
----
-
-### 🤝 Connect With Me
-
-\<div align="center">
-
-\<a href="[https://my-portfolio-tejas.vercel.app/](https://my-portfolio-tejas.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge\&logo=vercel\&logoColor=black)" /> \</a> \<a href="[https://github.com/TEJAS-creator](https://github.com/TEJAS-creator)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://linkedin.com/in/tejas-n-june2006](https://linkedin.com/in/tejas-n-june2006)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
-
-\<br/>\<br/>
-
-**Building · Learning · Experimenting · Shipping**
-
-\</div>
+</div>
