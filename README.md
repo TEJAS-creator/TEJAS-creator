@@ -21,29 +21,24 @@
 
 ## `$ whoami`
 
-```yaml
-name: Tejas N.
-role: B.Tech Computer Science student
-university: Manipal Institute of Technology, Bengaluru
-interests:
-  - AI Engineering & Agentic Systems
-  - Full-Stack Product Development
-  - Computer Vision & Applied Machine Learning
-  - Developer Tools and Automation
-currently_focused_on:
-  - Building practical AI-powered applications
-  - Learning agent workflows, retrieval and evaluation
-  - Strengthening computer science fundamentals
-mindset: "Learn deeply. Build relentlessly. Ship thoughtfully."
-```
+### Hey, I'm Tejas 👋
 
-I'm a computer science student who enjoys taking ideas from a rough concept to a working application. I like exploring the intersection of **AI, software engineering and practical problem-solving** — especially projects that combine a clean user experience with useful systems behind the scenes.
+🎓 **B.Tech Computer Science Student** at **Manipal Institute of Technology, Bengaluru**
 
-- 🔭 Building and experimenting with AI-powered applications.
-- 🧠 Learning the internals of LLMs, RAG pipelines and agentic workflows.
-- 👁️ Interested in computer vision, multimodal AI and geospatial intelligence.
-- ⚙️ Enjoy building full-stack tools, automations and developer-focused products.
-- 📍 Bengaluru, India.
+I'm an aspiring **AI Engineer and Full-Stack Developer** who enjoys turning ideas into practical applications. I explore the intersection of artificial intelligence, software engineering and product development — from intelligent systems to polished web experiences.
+
+**What I'm interested in**
+
+- 🤖 **AI & Agentic Systems** — LLMs, RAG, tool calling and multi-agent workflows
+- 👁️ **Computer Vision** — image understanding, detection and multimodal AI
+- 💻 **Full-Stack Development** — building complete, usable applications
+- ⚙️ **Developer Tools & Automation** — making workflows smarter and more efficient
+
+**Currently working on:** building practical AI-powered projects, strengthening my CS fundamentals, and learning how to take AI systems from prototype to production.
+
+> **My approach:** Learn deeply. Build relentlessly. Ship thoughtfully.
+
+📍 Bengaluru, India
 
 ## `~/projects` — Selected work
 
