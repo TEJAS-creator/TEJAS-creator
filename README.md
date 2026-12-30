@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Projects"/>
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Building+useful+things+with+AI.;Exploring+agents%2C+RAG+%26+computer+vision.;Turning+ideas+into+working+products.;Learning+by+building%2C+breaking+%26+improving." alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Building+useful+things+with+AI.;Exploring+agents%2C+RAG+%26+computer+vision.;Turning+ideas+into+working+products." alt="Typing introduction"/>
 
 </div>
 
@@ -21,48 +21,34 @@
 
 ### Hey, I'm Tejas 👋
 
-🎓 **B.Tech Computer Science Student** at **Manipal Institute of Technology, Bengaluru**
+🎓 **B.Tech CS Student** @ Manipal Institute of Technology, Bengaluru  
+Building practical **AI-powered apps** and **full-stack products** — from intelligent systems to clean web experiences.
 
-I'm an aspiring **AI Engineer and Full-Stack Developer** who enjoys turning ideas into practical applications. I explore the intersection of artificial intelligence, software engineering and product development — from intelligent systems to polished web experiences.
+- 🤖 **AI & Agents** — LLMs, RAG, tool calling
+- 👁️ **Computer Vision** — detection & multimodal AI
+- 💻 **Full-Stack & DevTools** — end-to-end apps & automation
 
-**What I'm interested in**
+> Learn deeply. Build relentlessly. Ship thoughtfully.
 
-- 🤖 **AI & Agentic Systems** — LLMs, RAG, tool calling and multi-agent workflows
-- 👁️ **Computer Vision** — image understanding, detection and multimodal AI
-- 💻 **Full-Stack Development** — building complete, usable applications
-- ⚙️ **Developer Tools & Automation** — making workflows smarter and more efficient
-
-**Currently working on:** building practical AI-powered projects, strengthening my CS fundamentals, and learning how to take AI systems from prototype to production.
-
-> **My approach:** Learn deeply. Build relentlessly. Ship thoughtfully.
-
-📍 Bengaluru, India
-
-## `Projects` — Selected work
+## `Projects`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🛰️ SATQ AI
-**Geospatial Intelligence Platform**
+Natural-language satellite imagery analysis with mapping, segmentation, and change detection.
 
-Natural-language-driven satellite imagery analysis with multimodal AI, computer vision, interactive mapping, segmentation and change detection.
-
-`React` `FastAPI` `PyTorch` `Gemini` `Grounding DINO` `SAM 2` `PostGIS`
-
+`React` `FastAPI` `PyTorch` `Gemini` `SAM 2` `PostGIS`  
 <a href="https://github.com/TEJAS-creator/AI-Project-FullStack">↗ View repository</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧱 AI Crack Detection
-**Infrastructure Inspection · Hackverse 2.0**
+Real-time structural defect analysis with automated reports. *IBM-judged Hackverse 2.0 finalist (90 teams).*
 
-AI-assisted structural defect analysis for images, videos and live camera feeds, with inspection reports and human review workflows. IBM-judged finalist among 90 teams.
-
-`React` `TypeScript` `FastAPI` `OpenCV` `Gemini` `IBM Granite`
-
+`React` `TS` `FastAPI` `OpenCV` `Gemini` `IBM Granite`  
 <a href="https://github.com/TEJAS-creator/CDS-Crack-Detection-System">↗ View repository</a>
 
 </td>
@@ -71,24 +57,18 @@ AI-assisted structural defect analysis for images, videos and live camera feeds,
 <td width="50%" valign="top">
 
 ### 🎙️ JARVIS
-**Voice-Controlled AI Coding Assistant**
+Voice-driven desktop coding assistant for codebase Q&A and Git/GitHub workflows.
 
-A voice-driven desktop assistant for codebase questions, general assistance and Git/GitHub workflows, using speech recognition and intent routing.
-
-`Python` `Groq Whisper` `LLMs` `Silero VAD` `Edge TTS` `GitHub CLI`
-
+`Python` `Groq Whisper` `Silero VAD` `Edge TTS` `GitHub CLI`  
 <a href="https://github.com/TEJAS-creator/Jarvis-Assistant">↗ View repository</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 📚 RAG Document Intelligence
-**Context-Aware Knowledge Retrieval**
+Context-aware Q&A for custom documents using chunking, vector search, and LLMs.
 
-A retrieval-augmented question-answering application for custom document collections, combining chunking, semantic retrieval, vector search and language models.
-
-`Python` `FAISS` `Hugging Face` `Flan-T5` `LangChain` `Streamlit`
-
+`Python` `FAISS` `Hugging Face` `Flan-T5` `LangChain` `Streamlit`  
 <a href="https://github.com/TEJAS-creator/Agentic-AI">↗ Explore AI work</a>
 
 </td>
@@ -97,65 +77,42 @@ A retrieval-augmented question-answering application for custom document collect
 <td width="50%" valign="top">
 
 ### 📊 AI Finance Analyzer
-**Spending Intelligence & Analytics**
+Financial analytics dashboard for expense categorization and spending insights.
 
-An interactive financial analytics application for exploring spending patterns, categorizing expenses and generating useful insights from financial data.
-
-`Python` `Pandas` `NumPy` `Matplotlib` `Scikit-learn` `Streamlit`
-
+`Python` `Pandas` `NumPy` `Scikit-learn` `Streamlit`  
 <a href="https://github.com/TEJAS-creator/finance-app">↗ View repository</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎵 SOUNDMATCH
-**Audio Fingerprinting & Song Identification**
+Distributed audio fingerprinting and song identification with parallel database search.
 
-A distributed audio-identification system using acoustic landmarks and parallel database search, with a dashboard for uploads and performance benchmarking.
-
-`C` `OpenMPI` `Python` `Librosa` `NumPy` `SciPy` `Flask`
-
+`C` `OpenMPI` `Python` `Librosa` `SciPy` `Flask`  
 <a href="https://github.com/TEJAS-creator/Sound-Match-System">↗ View repository</a>
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>➕ Explore more repositories</b></summary>
-<br/>
-
-Browse my public repositories, experiments and learning projects:
-
-**<a href="https://github.com/TEJAS-creator?tab=repositories">Open all repositories →</a>**
-
-</details>
+<p align="right"><a href="https://github.com/TEJAS-creator?tab=repositories"><b>Browse all repositories →</b></a></p>
 
 ## `⚡ tech_stack`
 
 <div align="center">
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,react,nextjs,html,css,tailwind,nodejs,fastapi&theme=dark" alt="Languages and Web Stack"/>
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,c&theme=dark" alt="Python, JavaScript, TypeScript, Java and C"/>
+<br/>
 
-**Frontend & Backend**
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn,postgres,sqlite,firebase,docker,git,github,vercel,vscode,linux&theme=dark" alt="AI, Databases, Cloud and Tools"/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs,fastapi&theme=dark" alt="React, Next.js, HTML, CSS, Tailwind, Node.js and FastAPI"/>
-
-**AI / ML & Data**
-
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="PyTorch, OpenCV and scikit-learn"/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-20232A?style=flat-square&logo=graphql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-00D9FF?style=flat-square&logo=opencv&logoColor=black"/>
-
-**Databases, Cloud & Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,docker,git,github,vercel,vscode,linux&theme=dark" alt="PostgreSQL, SQLite, Firebase, Docker, Git, GitHub, Vercel, VS Code and Linux"/>
 
 </div>
 
@@ -176,23 +133,15 @@ Browse my public repositories, experiments and learning projects:
 
 </div>
 
-## `🧭 beyond_the_code`
-
-I believe good engineering is more than getting something to run. I enjoy understanding why systems work, experimenting with new ideas, and improving through consistent practice.
-
-When I'm not building projects, I'm usually working through computer science fundamentals, solving DSA problems or exploring a new technology.
-
 ## `🤝 let's_connect`
 
 <div align="center">
 
-**Have an interesting idea, collaboration or opportunity? Let's talk.**
-
 <a href="https://my-portfolio-tejas.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20my%20website-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
 <a href="https://github.com/TEJAS-creator">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-111827?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
@@ -201,7 +150,7 @@ When I'm not building projects, I'm usually working through computer science fun
 
 <br/>
 
-*"Build things that make people curious about how they work."*
+📍 Bengaluru, India · *"Build things that make people curious about how they work."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00D9FF,50:0B1830,100:050816" width="100%" alt="Footer"/>
 
