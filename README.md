@@ -19,7 +19,7 @@
 
 ---
 
-## `$ whoami`
+## `whoami`
 
 ### Hey, I'm Tejas 👋
 
@@ -40,7 +40,7 @@ I'm an aspiring **AI Engineer and Full-Stack Developer** who enjoys turning idea
 
 📍 Bengaluru, India
 
-## `~/projects` — Selected work
+## `Projects` — Selected work
 
 <table>
 <tr>
