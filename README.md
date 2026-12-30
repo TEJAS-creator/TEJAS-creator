@@ -40,7 +40,6 @@ Building practical **AI-powered apps** and **full-stack products** — from inte
 Natural-language satellite imagery analysis with mapping, segmentation, and change detection.
 
 `React` `FastAPI` `PyTorch` `Gemini` `SAM 2` `PostGIS`  
-<a href="https://github.com/TEJAS-creator>↗ View repository</a>
 
 </td>
 <td width="50%" valign="top">
