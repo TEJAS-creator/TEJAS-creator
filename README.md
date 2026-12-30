@@ -19,8 +19,6 @@
 
 ---
 
-## `whoami`
-
 ### Hey, I'm Tejas 👋
 
 🎓 **B.Tech Computer Science Student** at **Manipal Institute of Technology, Bengaluru**
