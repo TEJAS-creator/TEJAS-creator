@@ -1,19 +1,23 @@
 <div align="center">
+  
+<!-- Animated Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050816,50:0B1830,100:00D9FF&text=TEJAS%20N.&fontColor=EAFBFF&fontSize=48&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cybersecurity%20Learner&descAlignY=60&descSize=14" width="100%" alt="Tejas Profile Header"/>
 
-<!-- Animated header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:050816,50:0B1830,100:00D9FF&amp;text=TEJAS%20N.&amp;fontColor=EAFBFF&amp;fontSize=48&amp;fontAlignY=38&amp;desc=AI%20Engineer%20in%20Progress%20%7C%20Full-Stack%20Developer%20%7C%20Learning%20%26%20Exploring%20Cybersecurity&amp;descAlignY=60&amp;descSize=16" width="100%" alt="Tejas Profile Header"/>
+<br/>
 
 <a href="https://my-portfolio-tejas.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=07111F" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=07111F"/>
 </a>
 <a href="https://github.com/TEJAS-creator">
-  <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://github.com/TEJAS-creator?tab=repositories">
-  <img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Projects"/>
+  <img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Turning+ideas+into+working+products.;Exploring+agents%2C+RAG+%26+computer+vision.;Currently+exploring+and+learning+Cyber+Security.;Building+useful+things+with+AI." alt="Typing introduction"/>
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=850&lines=Turning+ideas+into+working+products.;Exploring+agents%2C+RAG+%26+computer+vision.;Learning+and+exploring+cybersecurity.;Building+useful+things+with+AI." alt="Typing Introduction"/>
 
 </div>
 
