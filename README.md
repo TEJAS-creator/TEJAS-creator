@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Projects"/>
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Currently+exploring+and+learning+Cyber+Security.;Exploring+agents%2C+RAG+%26+computer+vision.;Turning+ideas+into+working+products.;Building+useful+things+with+AI." alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=720&lines=Turning+ideas+into+working+products.;Exploring+agents%2C+RAG+%26+computer+vision.;Currently+exploring+and+learning+Cyber+Security.;Building+useful+things+with+AI." alt="Typing introduction"/>
 
 </div>
 
