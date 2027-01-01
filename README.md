@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:050816,50:0B1830,100:00D9FF&text=TEJAS%20N.&fontColor=EAFBFF&fontSize=48&fontAlignY=38&desc=AI%20Engineer%20in%20Progress%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=16" width="100%" alt="Tejas animated profile header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:050816,50:0B1830,100:00D9FF&text=TEJAS%20N.&fontColor=EAFBFF&fontSize=48&fontAlignY=38&desc=AI%20Engineer%20in%20Progress%20%7C%20Full-Stack%20Developer%20%7C%20Learning%20%26%20Exploring%20Cybersecurity&descAlignY=60&descSize=16" width="100%" alt="Tejas animated profile header"/>
 
 <a href="https://my-portfolio-tejas.vercel.app/">
   <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=07111F" alt="Portfolio"/>
